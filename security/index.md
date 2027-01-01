@@ -26,3 +26,4 @@ Short summaries of public security standards, and our own checklists. Each page 
 ## Checklists
 
 - [Review an MCP server that uses HTTP](checklists/mcp-http-server.md) - Checks for an MCP server that runs on the user's own computer and uses Streamable HTTP, before it is published.
+- [Redact PII and sensitive metadata before sharing](checklists/pii-data-redaction.md) - Checks for removing personal data, secrets, timestamps, session IDs and local paths from screenshots, logs, recordings and posts before publishing them.
